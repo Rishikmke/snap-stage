@@ -1,27 +1,19 @@
-
-.main {
-  padding-top: 60px; /* To account for fixed navbar */
-}
-
-/* About Hero Section */
+/* About Hero */
 .about-hero {
-  background: 
-    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
-    url('https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
-  background-position: center;
-  background-repeat: no-repeat;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+              url('https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
   background-size: cover;
+  background-position: center;
   color: white;
   text-align: center;
-  padding: 8rem 2rem;
-  margin-bottom: 4rem;
+  padding: 8rem 0;
+  
 }
 
-
 .about-hero h1 {
-  font-family: 'Alex Brush', cursive;
-  font-size: 5rem;
+  font-size: 3.5rem;
   margin-bottom: 1.5rem;
+  font-family: 'Alex Brush', cursive;
   color: #ff6b6b;
 }
 
@@ -32,34 +24,115 @@
   line-height: 1.8;
 }
 
-/* Vision Section */
-.vision {
-  text-align: center;
-  padding: 4rem 2rem;
-  max-width: 1000px;
-  margin: 0 auto 4rem;
+/* Our Story Section */
+.our-story {
+  padding: 5rem 0;
 }
 
-.vision h2 {
-  color: #ff6b6b;
-  font-size: 1.2rem;
-  letter-spacing: 3px;
-  margin-bottom: 1rem;
+.our-story .container {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
 }
 
-.vision h1 {
-  font-size: 2.5rem;
-  margin-bottom: 2rem;
-  color: #333;
+.story-content {
+  flex: 1;
 }
 
-.vision p {
+.story-content h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1.5rem;
+  color: #2c3e50;
+  position: relative;
+}
+
+.story-content h2::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background-color: #e74c3c;
+}
+
+.story-content p {
+  margin-bottom: 1.5rem;
   font-size: 1.1rem;
   line-height: 1.8;
   color: #555;
 }
 
-/* Team Slider Section */
+.story-image {
+  flex: 1;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.story-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.5s;
+}
+
+.story-image:hover img {
+  transform: scale(1.05);
+}
+
+/* Our Values Section */
+.our-values {
+  padding: 5rem 0;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.our-values h2 {
+  font-size: 2.2rem;
+  margin-bottom: 3rem;
+  color: #2c3e50;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.value-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.value-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.value-card i {
+  font-size: 2.5rem;
+  color: #e74c3c;
+  margin-bottom: 1.5rem;
+}
+
+.value-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.value-card p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.6;
+}
+
 .team-slider-section {
   padding: 4rem 1rem;
   background-color: #f9f9f9;
@@ -134,119 +207,90 @@
   font-size: 0.9rem;
   line-height: 1.6;
 }
-
-/* Services Section */
-.services {
-  text-align: center;
-  padding: 4rem 2rem;
-  max-width: 1000px;
-  margin: 0 auto 4rem;
+/* Hide scrollbar */
+.slider-container::-webkit-scrollbar {
+  display: none;
 }
 
-.services h2 {
-  color: #ff6b6b;
-  font-size: 1.2rem;
-  letter-spacing: 3px;
-  margin-bottom: 1rem;
-}
-
-.services h1 {
-  font-size: 2.5rem;
-  margin-bottom: 2rem;
-  color: #333;
-}
-
-.services p {
-  font-size: 1.1rem;
-  line-height: 1.8;
-  color: #555;
-  text-align: left;
-}
-
-/* Collaboration CTA */
-.collab-cta {
-  background: 
-    linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-    url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  color: white;
-  padding: 5rem 2rem;
-  text-align: center;
-  margin-bottom: 4rem;
-}
-
-
-.collab-cta h1 {
-  font-size: 2.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.collab-cta p {
-  font-size: 1.2rem;
-}
-
-.collab-cta a {
-  color: #ff6b6b;
-  font-weight: 600;
-  text-decoration: none;
-  transition: color 0.3s;
-}
-
-.collab-cta a:hover {
-  color: #ff5252;
-}
-
-
+/* Responsive Styles */
 @media (max-width: 768px) {
-  .about-hero {
-    padding: 6rem 1.5rem;
+  .team-card {
+    flex: 0 0 220px;
+  }
+}
+
+@media (max-width: 576px) {
+  .team-card {
+    flex: 0 0 180px;
+  }
+  .team-card img {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+/* About CTA */
+.about-cta {
+  padding: 5rem 0;
+  text-align: center;
+  background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+              url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+.about-cta h2 {
+  font-size: 2.2rem;
+  margin-bottom: 2rem;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+  .our-story .container {
+    flex-direction: column;
   }
   
+  .story-image {
+    order: -1;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
   .about-hero h1 {
-    font-size: 3.5rem;
+    font-size: 2.8rem;
   }
   
   .about-hero p {
     font-size: 1rem;
   }
   
-  .vision h1,
-  .services h1,
-  .collab-cta h1 {
-    font-size: 2rem;
+  .values-grid {
+    grid-template-columns: 1fr 1fr;
   }
   
   .team-card {
-    flex: 0 0 250px;
+    flex: 0 0 220px;
   }
 }
 
-@media (max-width: 480px) {
+@media (max-width: 576px) {
   .about-hero {
-    padding: 5rem 1rem;
+    padding: 6rem 1rem;
+    margin-top: 70px;
   }
   
   .about-hero h1 {
-    font-size: 2.5rem;
+    font-size: 2.2rem;
   }
   
-  .vision,
-  .services,
-  .collab-cta {
-    padding: 3rem 1rem;
-  }
-  
-  .vision h1,
-  .services h1,
-  .collab-cta h1 {
-    font-size: 1.8rem;
+  .values-grid {
+    grid-template-columns: 1fr;
   }
   
   .team-card {
-    flex: 0 0 200px;
-    padding: 1rem;
+    flex: 0 0 180px;
   }
   
   .team-card img {

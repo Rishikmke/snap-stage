@@ -14,25 +14,17 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
   </head>
   <body>
-    <!-- Navbar -->
     <header class="navbar">
       <div class="logo">Snap Stage</div>
       <nav>
-        <div class="sidebar" id="sidebar">
+        <div class="main-nav">
           <a href="index.html">Home</a>
-          <a href="booking.html">Booking</a>
-          <a href="contact.html">Contact</a>
           <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="booking.html">Booking</a>
+     
         </div>
         <div class="navbar-menu-toggle">
           <i class="fa-solid fa-bars" id="bar"></i>
@@ -44,55 +36,61 @@
         </p>
         <div class="side-navbar-links">
           <p class="side-navbar-link"><a href="index.html">Home</a></p>
-          <p class="side-navbar-link">
-            <a href="booking.html">Booking</a>
-          </p>
-          <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
           <p class="side-navbar-link"><a href="about.html">About</a></p>
+          <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
+          <p class="side-navbar-link"><a href="booking.html">Booking</a></p>
+         
         </div>
       </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="hero-content">
-        <h1>Snap Stage</h1>
-        <p>-You Snap It, We Stage It-</p>
-      </div>
-    </section>
+    <main class="main-content">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-content">
+          <h1>Snap Stage</h1>
+          <p>-You Snap It, We Stage It-</p>
+          <a href="contact.html" class="cta-button">Get Started</a>
+        </div>
+      </section>
+
+      <!-- About Preview Section -->
+      <section class="about-preview">
+        <div class="container">
+          <div class="about-text">
+            <h2>About Snap Stage</h2>
+            <p>We are India's premier event staging company, transforming your visions into breathtaking realities. Our team of creative professionals brings years of experience to every project.</p>
+            <a href="about.html" class="learn-more">Learn More →</a>
+          </div>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Our Team">
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact CTA Section -->
+      <section class="contact-cta">
+        <div class="container">
+          <h2>Ready to Create Something Amazing?</h2>
+          <p>Contact us today to discuss your event needs and how we can bring your vision to life.</p>
+          <a href="contact.html" class="cta-button">Contact Us</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Icons -->
     <div class="floating-icons">
-      <!-- WhatsApp -->
-      <a
-        href="https://wa.me/916380979708"
-        class="whatsapp"
-        target="_blank"
-        title="Chat on WhatsApp"
-      >
+      <a href="https://wa.me/916380979708" class="whatsapp" target="_blank" title="Chat on WhatsApp">
         <i class="fab fa-whatsapp"></i>
       </a>
-
-      <!-- Telegram -->
-      <a
-        href="https://t.me/SnapStageSupport"
-        class="telegram"
-        target="_blank"
-        title="Message on Telegram"
-      >
+      <a href="https://t.me/SnapStageSupport" class="telegram" target="_blank" title="Message on Telegram">
         <i class="fab fa-telegram-plane"></i>
       </a>
-
-      <!-- Instagram -->
-      <a
-        href="https://www.instagram.com/snap_stage_/"
-        class="instagram"
-        target="_blank"
-        title="View on Instagram"
-      >
+      <a href="https://www.instagram.com/snap_stage_/" class="instagram" target="_blank" title="View on Instagram">
         <i class="fab fa-instagram"></i>
       </a>
     </div>
 
-    <!-- Footer -->
     <footer class="footer">
       <div class="footer-container">
         <div class="footer-box">
@@ -103,11 +101,11 @@
         </div>
         <div class="footer-box">
           <h3>Locations</h3>
-          <p><strong>Namakkal:</strong><br />3/257 Uthuvari Methupathi</p>
+          <p><strong>Namakkal:</strong><br />21b Savadi streer RP pudur Namakkal 637001</p>
         </div>
         <div class="footer-box" id="explore">
           <h3>Explore</h3>
-          <a href="#">Home</a>
+          <a href="index.html">Home</a>
           <a href="about.html">About</a>
           <a href="FAQ.html">FAQ</a>
           <a href="contact.html">Contact</a>
@@ -121,12 +119,40 @@
         </div>
       </div>
       <div class="social-links">
-        <a href="https://www.instagram.com/snap_stage_/"
-          ><i class="fa-brands fa-instagram"></i
-        ></a>
+        <a href="https://www.instagram.com/snap_stage_/"><i class="fa-brands fa-instagram"></i></a>
         <a href="#"><i class="fa-brands fa-linkedin"></i></a>
         <p>© 2025 Snap Stage. All rights reserved.</p>
       </div>
     </footer>
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+    const menuToggle = document.getElementById('bar');
+    const cancelButton = document.getElementById('cancel');
+    const sideNavbar = document.querySelector('.side-navbar');
+    const body = document.body;
+
+    // Toggle side navbar when menu icon is clicked
+    menuToggle.addEventListener('click', function() {
+        sideNavbar.classList.add('active');
+        body.classList.add('menu-active');
+    });
+
+    // Close side navbar when cancel button is clicked
+    cancelButton.addEventListener('click', function() {
+        sideNavbar.classList.remove('active');
+        body.classList.remove('menu-active');
+    });
+
+    // Close side navbar when clicking outside of it
+    document.addEventListener('click', function(event) {
+        if (!sideNavbar.contains(event.target) && 
+            event.target !== menuToggle && 
+            !menuToggle.contains(event.target)) {
+            sideNavbar.classList.remove('active');
+            body.classList.remove('menu-active');
+        }
+    });
+});
+    </script>
   </body>
 </html>

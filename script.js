@@ -29,5 +29,51 @@ bar.addEventListener("click", () => {
 });
 
 cancel.addEventListener("click", () => {
-  sidebar.style.right = "-250px";
+  sidebar.style.left = "-2500px";
+});
+document.addEventListener('DOMContentLoaded', function() {
+    const menuToggle = document.getElementById('bar');
+    const cancelButton = document.getElementById('cancel');
+    const sideNavbar = document.querySelector('.side-navbar');
+
+    // Toggle side navbar when menu icon is clicked
+    menuToggle.addEventListener('click', function() {
+        sideNavbar.style.display = 'block';
+    });
+
+    // Close side navbar when cancel button is clicked
+    cancelButton.addEventListener('click', function() {
+        sideNavbar.style.display = 'none';
+    });
+
+    // Close side navbar when clicking outside of it
+    document.addEventListener('click', function(event) {
+        if (!sideNavbar.contains(event.target) && event.target !== menuToggle) {
+            sideNavbar.style.display = 'none';
+        }
+    });
+});
+ document.addEventListener('DOMContentLoaded', function() {
+    const menuToggle = document.getElementById('bar');
+    const cancelButton = document.getElementById('cancel');
+    const sideNavbar = document.querySelector('.side-navbar');
+
+    // Toggle side navbar when menu icon is clicked
+    menuToggle.addEventListener('click', function() {
+        sideNavbar.classList.add('active');
+    });
+
+    // Close side navbar when cancel button is clicked
+    cancelButton.addEventListener('click', function() {
+        sideNavbar.classList.remove('active');
+    });
+
+    // Close side navbar when clicking outside of it
+    document.addEventListener('click', function(event) {
+        if (!sideNavbar.contains(event.target) && 
+            event.target !== menuToggle && 
+            !menuToggle.contains(event.target)) {
+            sideNavbar.classList.remove('active');
+        }
+    });
 });

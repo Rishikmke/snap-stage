@@ -1,24 +1,32 @@
+
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>FAQs | Snap Stage</title>
-  <link rel="stylesheet" href="faq.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="FAQ.css">
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FAQs | Snap Stage</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="faq.css" />
+    <script defer src="script.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Alex+Brush&family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
     <header class="navbar">
       <div class="logo">Snap Stage</div>
       <nav>
-        <div class="sidebar" id="sidebar">
+        <div class="main-nav">
           <a href="index.html">Home</a>
-          <a href="booking.html">Booking</a>
-          <a href="contact.html">Contact</a>
           <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="booking.html">Booking</a>
+          
         </div>
         <div class="navbar-menu-toggle">
           <i class="fa-solid fa-bars" id="bar"></i>
@@ -29,117 +37,265 @@
           <i class="fa-solid fa-xmark" id="cancel"></i>
         </p>
         <div class="side-navbar-links">
-          <p class="side-navbar-link"><a href="index.html">Home</a></p>
-          <p class="side-navbar-link">
-            <a href="booking.html">Booking</a>
-          </p>
-          <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
-          <p class="side-navbar-link"><a href="about.html">About</a></p>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="booking.html">Booking</a>
         </div>
       </div>
     </header>
-  <section class="faq-section">
-    <h1>FAQ ?</h1>
 
-    <div class="faq">
-      <h3>1. What is Snap Stage?</h3>
-      <p>Snap Stage is a registered micro enterprise that offers services in advertising, photography, travel planning, educational support, social work, creative arts, and personal services.
-</p>
+    <main class="main-content">
+      <!-- FAQ Hero Section -->
+      <section class="faq-hero">
+        <div class="container">
+          <h1>Frequently Asked Questions</h1>
+          <p>
+            Find answers to common questions about our services, booking process, and event planning.
+            Can't find what you're looking for? <a href="contact.html">Contact us</a> directly.
+          </p>
+        </div>
+      </section>
+
+      <!-- FAQ Search Section -->
+      <section class="faq-search">
+        <div class="container">
+          <div class="search-container">
+            <input type="text" placeholder="Search FAQs..." id="faqSearch">
+            <button type="submit"><i class="fas fa-search"></i></button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Categories -->
+      <section class="faq-categories">
+        <div class="container">
+          <div class="category-buttons">
+            <button class="category-btn active" data-category="all">All Questions</button>
+            <button class="category-btn" data-category="booking">Booking</button>
+            <button class="category-btn" data-category="services">Services</button>
+            <button class="category-btn" data-category="payments">Payments</button>
+            <button class="category-btn" data-category="logistics">Logistics</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Accordion -->
+      <section class="faq-accordion">
+        <div class="container">
+          <div class="faq-item" data-category="booking">
+            <button class="faq-question">
+              How far in advance should I book my event?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We recommend booking at least 3-6 months in advance for weddings and large events, 
+                and at least 1 month for smaller events. Popular dates (especially weekends and holidays) 
+                tend to book up quickly, so earlier is always better.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="services">
+            <button class="faq-question">
+              What types of events do you stage?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We specialize in a wide range of events including:
+              </p>
+              <ul>
+                <li>Weddings and receptions</li>
+                <li>Birthday celebrations</li>
+                <li>Corporate events and product launches</li>
+                <li>College fests and cultural programs</li>
+                <li>Exhibitions and trade shows</li>
+                <li>Private parties and social gatherings</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="payments">
+            <button class="faq-question">
+              What payment methods do you accept?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We accept all major payment methods:
+              </p>
+              <ul>
+                <li>Credit/Debit cards (Visa, MasterCard, Rupay)</li>
+                <li>Bank transfers</li>
+                <li>UPI payments (PhonePe, Google Pay, Paytm)</li>
+                <li>Cash (for in-person transactions)</li>
+              </ul>
+              <p>
+                A 30% deposit is required to confirm your booking, with the balance due 7 days before your event.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="logistics">
+            <button class="faq-question">
+              Do you provide setup and takedown services?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, all our packages include professional setup and takedown services. Our team will:
+              </p>
+              <ul>
+                <li>Arrive at least 2 hours before your event start time</li>
+                <li>Handle all setup according to the agreed plan</li>
+                <li>Remain available throughout the event for any adjustments</li>
+                <li>Return after the event to dismantle and remove all staging</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="booking">
+            <button class="faq-question">
+              Can I make changes to my booking after confirmation?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, you can make changes to your booking up to 14 days before your event date, 
+                subject to availability. Changes requested within 14 days may incur additional fees. 
+                Major changes to the event scope or design may require a new quote.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="services">
+            <button class="faq-question">
+              Do you provide lighting and sound equipment?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yes, we offer complete AV packages that include:
+              </p>
+              <ul>
+                <li>Professional lighting systems</li>
+                <li>High-quality sound equipment</li>
+                <li>Projection screens and video equipment</li>
+                <li>Technical support staff</li>
+              </ul>
+              <p>
+                These can be added to any staging package or booked separately.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="logistics">
+            <button class="faq-question">
+              What areas do you serve?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                We primarily serve Namakkal and surrounding areas within a 100km radius. 
+                For events beyond this area, we charge a transportation fee based on distance. 
+                We regularly service:
+              </p>
+              <ul>
+                <li>Namakkal</li>
+                <li>Salem</li>
+                <li>Erode</li>
+                <li>Karur</li>
+                <li>Trichy</li>
+                <li>Coimbatore</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="faq-item" data-category="payments">
+            <button class="faq-question">
+              What is your cancellation policy?
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Our cancellation policy is as follows:
+              </p>
+              <ul>
+                <li>More than 30 days before event: Full refund minus 10% administrative fee</li>
+                <li>15-30 days before event: 50% refund</li>
+                <li>7-14 days before event: 25% refund</li>
+                <li>Less than 7 days before event: No refund</li>
+              </ul>
+              <p>
+                All cancellations must be made in writing. We may offer rescheduling options in lieu of cancellation.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Still Have Questions Section -->
+      <section class="faq-cta">
+        <div class="container">
+          <h2>Still have questions?</h2>
+          <p>We're happy to help! Contact our team directly for personalized assistance.</p>
+          <div class="cta-buttons">
+            <a href="contact.html" class="cta-button">Contact Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Icons -->
+    <div class="floating-icons">
+      <a href="https://wa.me/916380979708" class="whatsapp" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://t.me/SnapStageSupport" class="telegram" target="_blank" title="Message on Telegram">
+        <i class="fab fa-telegram-plane"></i>
+      </a>
+      <a href="https://www.instagram.com/snap_stage_/" class="instagram" target="_blank" title="View on Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
     </div>
 
-    <div class="faq">
-      <h3>2. What kind of advertising services do you provide?</h3>
-      <p>We handle both digital and offline advertising, including content creation, campaign planning, social media marketing, and market research.</p>
-    </div>
-
-    <div class="faq">
-      <h3>3. Do you offer event photography or only commercial shoots?</h3>
-      <p>We offer both. Our team covers weddings, birthdays, corporate events, as well as branding and product shoots.</p>
-    </div>
-
-    <div class="faq">
-      <h3>4. Can I book a complete tour package through Snap Stage?</h3>
-      <p>Yes, we provide complete travel agency services including ticket booking, hotel reservations, and customized tour plans.</p>
-    </div>
-
-    <div class="faq">
-      <h3>5. What educational support services are available?</h3>
-      <p>We provide online and offline tutoring, study materials, career guidance sessions, and training workshops for students.</p>
-    </div>
-
-    <div class="faq">
-      <h3>6. What kind of social work does Snap Stage do?</h3>
-      <p>We engage in non-residential social activities like awareness campaigns, youth skill development, and support for underprivileged communities.</p>
-    </div>
-
-    <div class="faq">
-      <h3>7. Are you involved in any entertainment services?</h3>
-      <p>Yes, we organize cultural events, talent showcases, and digital media productions involving music, drama, and arts.</p>
-    </div>
-    <div class="faq">
-      <h3>8. What are “personal services” in your offerings?</h3>
-      <p>These include event coordination, marriage bureau services, and other customized client-focused services.</p>
-    </div>
-    <div class="faq">
-      <h3>9. Is Snap Stage officially registered?</h3>
-      <p>Yes, Snap Stage is officially registered under the Udyam MSME portal</p>
-    </div>
-    <div class="faq">
-      <h3>10. How can I contact Snap Stage?</h3>
-      <p>You can reach us via mobile at <a href="https://wa.me/916380979708">+91 63809 79708</a>, email at <a href="mailto:snapstage@gmail.com">snapstage@gmail.com</a>, or through the contact form on our website.</p>
-    </div>
-
-  </section>
-<div class="floating-icons">
-  <!-- WhatsApp -->
-  <a href="https://wa.me/916380979708" class="whatsapp" target="_blank" title="Chat on WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-  </a>
-
-  <!-- Telegram -->
-  <a href="https://t.me/SnapStageSupport" class="telegram" target="_blank" title="Message on Telegram">
-    <i class="fab fa-telegram-plane"></i>
-  </a>
-
-  <!-- Instagram -->
-  <a href="https://www.instagram.com/snap_stage_/" class="instagram" target="_blank" title="View on Instagram">
-    <i class="fab fa-instagram"></i>
-  </a>
-</div>
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-box">
-        <h3>Call Us</h3>
-        <p><strong>India:</strong> +91 63830 85823</p>
-        <h3>Write to Us</h3>
-        <p>snapstage@gmail.com</p>
+   <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>Call Us</h3>
+          <p><strong>India:</strong> +91 63830 85823</p>
+          <h3>Write to Us</h3>
+          <p>snapstage@gmail.com</p>
+        </div>
+        <div class="footer-box">
+          <h3>Locations</h3>
+          <p><strong>Namakkal:</strong><br />21b Savadi streer RP pudur Namakkal 637001</p>
+        </div>
+        <div class="footer-box" id="explore">
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="FAQ.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-box" id="services">
+          <h3>Services</h3>
+            <a href="booking.html">Birthday Celebrations</a>
+          <a href="booking.html">Marriage Functions</a>
+          <a href="booking.html">Corporate Events</a>
+          <a href="booking.html">College Fest</a>
+        </div>
       </div>
-      <div class="footer-box">
-        <h3>Locations</h3>
-        <p><strong>Namakkal:</strong><br />3/257 Uthuvari Methupathi</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/snap_stage_/"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <p>© 2025 Snap Stage. All rights reserved.</p>
       </div>
-      <div class="footer-box" id="explore">
-        <h3>Explore</h3>
-        <a href="#">Home</a>
-        <a href="about.html">About</a>
-        <a href="FAQ.html">FAQ</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div class="footer-box" id="services">
-        <h3>Services</h3>
-        <a href="booking.html">Birthday Celebrations</a>
-        <a href="booking.html">Marriage Functions</a>
-        <a href="booking.html">Corporate Events</a>
-        <a href="booking.html">College Fest</a>
-      </div>
-    </div>
-    <div class="social-links">
-      <a href="https://www.instagram.com/snap_stage_/"><i class="fa-brands fa-instagram"></i></a>
-      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-      <p>© 2025 Snap Stage. All rights reserved.</p>
-    </div>
-  </footer>
+    </footer>
 
-</body>
+    <script src="script.js"></script>
+    <script src="faq.js"></script>
+  </body>
 </html>

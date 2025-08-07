@@ -1,34 +1,34 @@
+
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Contact | Snap Stage</title>
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="contact.css" />
-  <script defer src="script.js"></script>
-  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Alex+Brush&family=Poppins&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <!-- Font Awesome CDN for icons -->
-   <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
-
-<link
-  rel="stylesheet"
-  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-/>
-
-</head>
-<body>
-     <header class="navbar">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | Snap Stage</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="contact.css" />
+    <script defer src="script.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Alex+Brush&family=Poppins&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
       <div class="logo">Snap Stage</div>
       <nav>
-        <div class="sidebar" id="sidebar">
+        <div class="main-nav">
           <a href="index.html">Home</a>
-          <a href="booking.html">Booking</a>
-          <a href="contact.html">Contact</a>
           <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="booking.html">Booking</a>
         </div>
         <div class="navbar-menu-toggle">
-       <i class="fa-solid fa-bars" id="bar"></i>
+          <i class="fa-solid fa-bars" id="bar"></i>
         </div>
       </nav>
       <div class="side-navbar">
@@ -37,96 +37,164 @@
         </p>
         <div class="side-navbar-links">
           <p class="side-navbar-link"><a href="index.html">Home</a></p>
-          <p class="side-navbar-link">
-            <a href="booking.html">Booking</a>
-          </p>
-          <p class="side-navbar-link"><a href="contact.html">Contact</a></p>
           <p class="side-navbar-link"><a href="about.html">About</a></p>
+          <p class="side-navbar-link"><a href="contact.html" class="active">Contact</a></p>
+          <p class="side-navbar-link"><a href="booking.html">Booking</a></p>
         </div>
       </div>
     </header>
-  <div class="contact-container">
-    <div class="contact-info">
-      <h2>Get in Touch</h2>
-      <p><strong>Snap Stage</strong><br>
-        3/257, Uthuvari, Methupathi<br>
-        Namakkal - 637020, Tamil Nadu, India
-      </p>
-      <p>📱 Mobile: +91 63830 85823</p>
-      <p>📧 Email: snapstage@gmail.com</p>
+
+    <main class="main-content">
+      <!-- Contact Hero Section -->
+      <section class="contact-hero">
+        <div class="container">
+          <h1>Get in Touch</h1>
+          <p>
+            Have questions about our services or ready to start planning your next event? 
+            Reach out to us - we'd love to hear from you!
+          </p>
+        </div>
+      </section>
+
+      <!-- Contact Methods Section -->
+      <section class="contact-methods">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-card">
+              <i class="fas fa-phone-alt"></i>
+              <h3>Call Us</h3>
+              <p>+91 63830 85823</p>
+              <p>Monday - Friday, 9am to 6pm</p>
+            </div>
+            <div class="contact-card">
+              <i class="fas fa-envelope"></i>
+              <h3>Email Us</h3>
+              <p>snapstage@gmail.com</p>
+              <p>Response within 24 hours</p>
+            </div>
+            <div class="contact-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <h3>Visit Us</h3>
+              <p>21b Savadi Street</p>
+              <p>RP pudur, Namakkal 637001</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Form Section -->
+      <section class="contact-form-section">
+        <div class="container">
+          <div class="form-container">
+            <h2>Send Us a Message</h2>
+            <form id="contactForm">
+              <div class="form-group">
+                <input type="text" id="name" name="name" required>
+                <label for="name">Your Name</label>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" name="email" required>
+                <label for="email">Email Address</label>
+              </div>
+              <div class="form-group">
+                <input type="tel" id="phone" name="phone">
+                <label for="phone">Phone Number (Optional)</label>
+              </div>
+              <div class="form-group">
+                <select id="service" name="service" required>
+                  <option value="" disabled selected></option>
+                  <option value="birthday">Birthday Celebration</option>
+                  <option value="wedding">Wedding Function</option>
+                  <option value="corporate">Corporate Event</option>
+                  <option value="college">College Fest</option>
+                  <option value="other">Other</option>
+                </select>
+                <label for="service">Service Interested In</label>
+              </div>
+              <div class="form-group">
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <label for="message">Your Message</label>
+              </div>
+              <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+          </div>
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.123456789012!2d78.123456!3d11.123456!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDA3JzI0LjQiTiA3OMKwMDcnMjQuNCJF!5e0!3m2!1sen!2sin!4v1234567890123!5m2!1sen!2sin" 
+                    width="100%" 
+                    height="100%" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Preview Section -->
+      <section class="faq-preview">
+        <div class="container">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-grid">
+            <div class="faq-item">
+              <h3>How far in advance should I book?</h3>
+              <p>We recommend booking at least 3-6 months in advance for weddings and large events, and at least 1 month for smaller events.</p>
+            </div>
+            <div class="faq-item">
+              <h3>What areas do you serve?</h3>
+              <p>We primarily serve Namakkal and surrounding areas, but we're available for events throughout Tamil Nadu.</p>
+            </div>
+          </div>
+          <a href="faq.html" class="view-all">View All FAQs →</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Floating Icons -->
+    <div class="floating-icons">
+      <a href="https://wa.me/916380979708" class="whatsapp" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="https://t.me/SnapStageSupport" class="telegram" target="_blank" title="Message on Telegram">
+        <i class="fab fa-telegram-plane"></i>
+      </a>
+      <a href="https://www.instagram.com/snap_stage_/" class="instagram" target="_blank" title="View on Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
     </div>
-
-    <div class="contact-form">
-      <form>
-        <input type="text" placeholder="Name *" required />
-        <input type="email" placeholder="Email *" required />
-        <input type="tel" placeholder="Phone *" required />
-        <textarea rows="5" placeholder="Message *" required></textarea>
-        <button type="submit">SUBMIT</button>
-      </form>
-    </div>
-  </div>
-<div class="map-container">
-  <iframe
-    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3910.4645471451397!2d78.15907527586962!3d11.219223551540057!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bab1a19f10e1b05%3A0xcfaee11db70d1542!2sMethupatti%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1722072110000!5m2!1sen!2sin"
-    width="100%"
-    height="350"
-    style="border:0; border-radius: 10px;"
-    allowfullscreen=""
-    loading="lazy"
-    referrerpolicy="no-referrer-when-downgrade">
-  </iframe>
-</div>
-<div class="floating-icons">
-  <!-- WhatsApp -->
-  <a href="https://wa.me/916380979708" class="whatsapp" target="_blank" title="Chat on WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-  </a>
-
-  <!-- Telegram -->
-  <a href="https://t.me/SnapStageSupport" class="telegram" target="_blank" title="Message on Telegram">
-    <i class="fab fa-telegram-plane"></i>
-  </a>
-
-  <!-- Instagram -->
-  <a href="https://www.instagram.com/snap_stage_/" class="instagram" target="_blank" title="View on Instagram">
-    <i class="fab fa-instagram"></i>
-  </a>
-</div>
-
 
   <footer class="footer">
-    <div class="footer-container">
-      <div class="footer-box">
-        <h3>Call Us</h3>
-        <p><strong>India:</strong> +91 63830 85823</p>
-        <h3>Write to Us</h3>
-        <p>snapstage@gmail.com</p>
+      <div class="footer-container">
+        <div class="footer-box">
+          <h3>Call Us</h3>
+          <p><strong>India:</strong> +91 63830 85823</p>
+          <h3>Write to Us</h3>
+          <p>snapstage@gmail.com</p>
+        </div>
+        <div class="footer-box">
+          <h3>Locations</h3>
+          <p><strong>Namakkal:</strong><br />21b Savadi streer RP pudur Namakkal 637001</p>
+        </div>
+        <div class="footer-box" id="explore">
+          <h3>Explore</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="FAQ.html">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-box" id="services">
+          <h3>Services</h3>
+           <a href="booking.html">Birthday Celebrations</a>
+          <a href="booking.html">Marriage Functions</a>
+          <a href="booking.html">Corporate Events</a>
+          <a href="booking.html">College Fest</a>
+        </div>
       </div>
-      <div class="footer-box">
-        <h3>Locations</h3>
-        <p><strong>Namakkal:</strong><br />3/257, Uthuvari, Methupathi</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/snap_stage_/"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+        <p>© 2025 Snap Stage. All rights reserved.</p>
       </div>
-      <div class="footer-box" id="explore">
-        <h3>Explore</h3>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="FAQ.html">FAQ</a>
-        <a href="contact.html">Contact</a>
-      </div>
-      <div class="footer-box" id="services">
-        <h3>Services</h3>
-        <a href="booking.html">Birthday Celebrations</a>
-        <a href="booking.html">Marriage Functions</a>
-        <a href="booking.html">Corporate Events</a>
-        <a href="booking.html">College Fest</a>
-      </div>
-    </div>
-    <div class="social-links">
-      <a href="https://www.instagram.com/snap_stage_/"><i class="fa-brands fa-instagram"></i></a>
-      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-      <p>© 2025 Snap Stage. All rights reserved.</p>
-    </div>
-  </footer>
-</body>
+    </footer>
+    <script src="script.js"></script>
+  </body>
 </html>
